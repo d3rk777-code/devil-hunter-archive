@@ -1,0 +1,29 @@
+[
+    {
+        "nome": "Dante",
+        "arma": "Rebellion",
+        "estilo": "Swordmaster",
+        "jogo": "Devil May Cry"
+    },
+
+    {
+        "nome": "Vergil",
+        "arma": "Yamato",
+        "estilo": "Dark Slayer",
+        "jogo": "Devil May Cry 3"
+    },
+
+    {
+        "nome": "Nero",
+        "arma": "Red Queen",
+        "estilo": "Devil Bringer",
+        "jogo": "Devil May Cry 4"
+    },
+
+    {
+        "nome": "V",
+        "arma": "Familiars",
+        "estilo": "Invocador",
+        "jogo": "Devil May Cry 5"
+    }
+]
